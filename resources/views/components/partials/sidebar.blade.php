@@ -10,17 +10,21 @@
                     Poliklinik
                 </div>
 
-                @if (request()->is('admin*'))
+                @php
+                    $userRole = auth()->user()?->role;
+                @endphp
+
+                @if ($userRole === 'admin' || request()->is('admin*'))
                     <span
                         class="text-[10px] font-bold uppercase tracking-wider bg-indigo-400/20 text-indigo-300 border border-indigo-400/30 px-2 py-0.5 rounded-md">
                         Admin
                     </span>
-                @elseif(request()->is('dokter*'))
+                @elseif($userRole === 'dokter' || request()->is('dokter*'))
                     <span
                         class="text-[10px] font-bold uppercase tracking-wider bg-purple-400/20 text-purple-300 border border-purple-400/30 px-2 py-0.5 rounded-md">
                         Dokter
                     </span>
-                @elseif(request()->is('pasien*'))
+                @elseif($userRole === 'pasien' || request()->is('pasien*'))
                     <span
                         class="text-[10px] font-bold uppercase tracking-wider bg-amber-400/20 text-amber-300 border border-amber-400/30 px-2 py-0.5 rounded-md">
                         Pasien
@@ -43,7 +47,7 @@
 
 
         {{-- ================= ADMIN ================= --}}
-        @if (request()->is('admin*'))
+        @if ($userRole === 'admin' || request()->is('admin*'))
             <p class="text-xs font-bold uppercase tracking-widest text-indigo-400 px-3 mb-3">
                 Menu Admin
             </p>
@@ -80,7 +84,7 @@
 
 
         {{-- ================= PASIEN ================= --}}
-        @if (request()->is('pasien*'))
+        @if ($userRole === 'pasien' || request()->is('pasien*'))
             <p class="text-xs uppercase tracking-widest text-indigo-400 px-3 mb-3 mt-6">
                 Menu Pasien
             </p>
@@ -108,7 +112,7 @@
         @endif
 
         {{-- ================ DOKTER ================ --}}
-        @if (request()->is('dokter*'))
+        @if ($userRole === 'dokter' || request()->is('dokter*'))
             <p class="text-xs uppercase tracking-widest text-indigo-400 px-3 mt-6">
                 Menu Dokter
             </p>
@@ -139,6 +143,21 @@
                     Riwayat Pasien
                 </a>
 
+            </div>
+        @endif
+
+        {{-- ================ AKUN (SEMUA ROLE) ================ --}}
+        @if (auth()->check())
+            <p class="text-xs uppercase tracking-widest text-indigo-400 px-3 mb-3 mt-6">
+                Akun
+            </p>
+
+            <div class="space-y-1">
+                <a href="{{ route('profile.edit') }}"
+                    class="{{ $baseLink }} {{ request()->routeIs('profile.*') ? $active : $inactive }}">
+                    <i class="fas fa-user-gear w-4 text-center"></i>
+                    Profile & Ganti Password
+                </a>
             </div>
         @endif
 

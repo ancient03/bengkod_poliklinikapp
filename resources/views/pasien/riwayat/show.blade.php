@@ -24,8 +24,7 @@
         <div class="lg:col-span-2 space-y-6">
             <div class="card bg-base-100 shadow-sm rounded-2xl border border-slate-200">
                 <div class="card-body p-6">
-                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
-                        <i class="fas fa-notes-medical text-blue-600"></i>
+                    <h3 class="text-lg font-bold text-slate-800 mb-4">
                         Informasi Pendaftaran & Pemeriksaan
                     </h3>
 
@@ -73,8 +72,7 @@
             {{-- Catatan Dokter --}}
             <div class="card bg-base-100 shadow-sm rounded-2xl border border-slate-200">
                 <div class="card-body p-6">
-                    <h3 class="text-lg font-bold text-slate-800 mb-3 flex items-center gap-2">
-                        <i class="fas fa-stethoscope text-indigo-600"></i>
+                    <h3 class="text-lg font-bold text-slate-800 mb-3">
                         Catatan Dokter
                     </h3>
                     <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 text-sm whitespace-pre-line">
@@ -86,8 +84,7 @@
             {{-- Daftar Obat --}}
             <div class="card bg-base-100 shadow-sm rounded-2xl border border-slate-200">
                 <div class="card-body p-6">
-                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
-                        <i class="fas fa-pills text-emerald-600"></i>
+                    <h3 class="text-lg font-bold text-slate-800 mb-4">
                         Daftar Obat
                     </h3>
 
@@ -133,8 +130,7 @@
         <div>
             <div class="card bg-base-100 shadow-sm rounded-2xl border border-slate-200 sticky top-24">
                 <div class="card-body p-6">
-                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
-                        <i class="fas fa-receipt text-amber-600"></i>
+                    <h3 class="text-lg font-bold text-slate-800 mb-4">
                         Rincian Biaya
                     </h3>
 

@@ -6,7 +6,7 @@
                 <div class="card-body">
 
                     <h2 class="text-2xl font-bold text-center mb-6">
-                        🏥 Pendaftaran Poli
+                        Pendaftaran Poli
                     </h2>
 
                     {{-- Toast Success --}}
